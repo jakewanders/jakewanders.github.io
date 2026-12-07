@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jake Nelson — Senior Software Engineer &amp; Technical Lead</title>
-  <meta name="description" content="Jake Nelson is a senior software engineer and technical lead who has led front-end teams on React/TypeScript micro-frontend platforms, with a focus on agentic engineering, MCP tooling, and agent harnesses.">
+  <meta name="description" content="Jake Nelson is a senior software engineer and technical lead with 9+ years building React and TypeScript products, most recently as technical lead on a micro-frontend platform. Product-minded, with a focus on agentic engineering, MCP tooling, and agent harnesses.">
   <meta name="author" content="Jake Nelson">
   <link rel="canonical" href="https://jakewanders.github.io/">
   <meta property="og:type" content="profile">
@@ -48,6 +48,7 @@
       <a href="/contact/">contact</a>
     </nav>
     <div class="topbar-actions">
+      <a class="print-link" href="/jake-nelson-resume.pdf" download>pdf</a>
       <a class="print-link" href="javascript:window.print()">print</a>
       <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode">
       <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -71,14 +72,28 @@
   <section class="section" id="summary">
     <h2>Summary</h2>
     <div class="body">
-      <p class="lede">Front-end-focused senior engineer who has led teams on large React and TypeScript codebases, and who has spent the last few years on a second discipline: making AI-assisted development reliable enough to trust with real work.</p>
-      <p>Most recently technical lead at RV LIFE on a micro-frontend platform and its design system. Before software, ten years managing people, accounts, and processes.</p>
+      <p class="lede">Senior frontend engineer with 9+ years building React and TypeScript products, most recently as technical lead on a micro-frontend platform. I also do the product work around the code (scoping, sequencing, and trade-offs with product and design), and I have spent the last few years making AI-assisted development reliable enough to trust with real work.</p>
+      <p>Technical lead at RV LIFE on a micro-frontend platform and its design system until Sep 2026; since then, founder and lead engineer of SiteLaunch RVA, a web studio for Richmond small businesses. Before software, a decade in operations, auditing, and account management.</p>
     </div>
   </section>
 
   <section class="section entries" id="experience">
     <h2>Experience</h2>
     <div class="body">
+
+      <article class="entry">
+        <div class="when">Sep 2026 — Present</div>
+        <div>
+          <h3>Founder &amp; Lead Engineer <span class="org">· <a href="/work/#sitelaunchrva">SiteLaunch RVA</a></span></h3>
+          <p class="summary">Web studio for Richmond small businesses (sitelaunchrva.com). Sites go live one to four weeks after content is delivered, sold as a one-time build or on a monthly care plan.</p>
+          <ul>
+            <li>Designed and built the studio's site in Next.js, React, TypeScript, and Sanity, and set the packages and pricing after surveying what Richmond competitors charge and include.</li>
+            <li>Built a pipeline that scaffolds, fills, and audits client sites from shared Next.js templates and typed Zod content schemas, with Lighthouse audits in the loop.</li>
+            <li>Made the site readable by search engines and AI tools: LocalBusiness structured data, schema.org offers, and an llms.txt, all generated from one typed pricing module so they cannot drift apart.</li>
+          </ul>
+          <ul class="tags"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Sanity</li><li>Zod</li><li>SEO</li><li>Vercel</li></ul>
+        </div>
+      </article>
 
       <article class="entry">
         <div class="when">Mar 2022 — Sep 2026</div>
@@ -127,7 +142,7 @@
         <div class="when">2007 — 2017</div>
         <div>
           <h3>Before software <span class="org">· Operations, audit, and sales</span></h3>
-          <p class="summary">Contracting auditor at National Guardian Life (automated reporting for the contracting team); client relations and logistics account manager at Rockfarm Supply Chain Solutions (owned KPIs, billing, and cost-saving initiatives for a major client, and automated away much of the manual order entry with AutoHotkey); VP of Sales at a non-profit business incubator; performance instructor at a Lowe's distribution center. Ten years of managing people, accounts, and processes before writing code for a living.</p>
+          <p class="summary">Contracting auditor at National Guardian Life (automated reporting for the contracting team); client relations and logistics account manager at Rockfarm Supply Chain Solutions (owned KPIs, billing, and cost-saving initiatives for a major client, and automated away much of the manual order entry with AutoHotkey); VP of Sales at a non-profit business incubator; performance instructor at a Lowe's distribution center. A decade in operations, auditing, and account management before writing code for a living.</p>
         </div>
       </article>
     </div>
@@ -138,7 +153,7 @@
     <div class="body">
       <p>Work across the software development lifecycle, delivered as reusable agent infrastructure rather than one-off prompts.</p>
       <ul>
-        <li><strong>MCP server.</strong> Built a Model Context Protocol server at RV LIFE that connected Slack, Jira, Figma, the internal knowledge base, and the design system, and stored workflow state, transitions, and prior work context so agents could pick up work without colliding.</li>
+        <li><strong>MCP server.</strong> Built a personal Model Context Protocol server at RV LIFE that connected Slack, Jira, Figma, the internal knowledge base, and the design system, and stored workflow state, transitions, and prior work context so agents could pick up work without colliding.</li>
         <li><strong>Custom skills library.</strong> Authored a suite of skills that package repeatable engineering workflows — brainstorming and spec-writing, plan execution, TDD loops, code review, release and deploy runbooks — so an agent picks the right procedure instead of improvising.</li>
         <li><strong>Harness engineering.</strong> <a href="https://github.com/jakewanders/ai-coding-harness">ai-coding-harness</a> is an open-source TypeScript MCP server and Claude Code plugin. It runs one fresh subagent per stage, merges independent review passes, including an adversarial one, into a single verdict, and gates commits and pull requests on recorded evidence rather than assertions.</li>
         <li><strong>Multi-agent system (personal project).</strong> Built an event-driven trading system that routes live news through a five-agent LLM pipeline into structured signals, with layered risk controls and circuit breakers. <a class="no-print" href="/work/#edgeseeker">Case study →</a></li>
@@ -169,13 +184,6 @@
       <article class="entry">
         <div class="when">2026</div>
         <div>
-          <h3><a href="/work/#sitelaunchrva">SiteLaunch RVA</a></h3>
-          <p class="summary">My web studio for Richmond small businesses, live at sitelaunchrva.com, founded Sep 2026.</p>
-        </div>
-      </article>
-      <article class="entry">
-        <div class="when">2026</div>
-        <div>
           <h3><a href="/work/#edgeseeker">EdgeSeeker</a></h3>
           <p class="summary">Automated prediction-market trading system: news-driven multi-agent LLM pipeline plus a low-latency arbitrage engine, with layered risk management.</p>
         </div>
@@ -195,11 +203,11 @@
     <h2>Skills</h2>
     <div class="body">
       <dl class="skills">
-        <dt>languages</dt><dd>TypeScript, JavaScript (ES2015+), HTML &amp; CSS, SQL, Python (working knowledge), Shell scripting</dd>
-        <dt>front end</dt><dd>React, Next.js, micro-frontend architecture, Redux, design systems, accessibility, component composition, CSS/Sass, Tailwind, shadcn/ui, Radix, TanStack Query and Table, React Hook Form, dnd-kit, Webpack</dd>
-        <dt>back end</dt><dd>Node, Express, REST and WebSocket APIs, MongoDB, PostgreSQL, Supabase, Zod schema validation</dd>
-        <dt>ai &amp; agents</dt><dd>Anthropic API, MCP server design and the MCP TypeScript SDK, Claude Code skills and hooks, multi-agent orchestration, eval and verification harnesses, agentic QA, agentic user-testing workflows, business automation, Telegram and Discord bots, scheduled data pipelines and scraping</dd>
-        <dt>practice</dt><dd>Technical and team leadership, code review, TDD (Jest, Vitest, Testing Library, Cypress, Playwright), automated accessibility testing (axe-core, jsx-a11y), agile delivery, CI/CD (GitHub Actions), technical writing and runbooks</dd>
+        <dt>languages</dt><dd>TypeScript, JavaScript, HTML &amp; CSS, SQL, Python (working knowledge), Shell scripting</dd>
+        <dt>front end</dt><dd>React, Next.js, frontend architecture, micro-frontend architecture, Redux, design systems, accessibility, component composition, CSS/Sass, Tailwind, shadcn/ui, Radix, TanStack Query and Table, React Hook Form, dnd-kit, Webpack</dd>
+        <dt>back end</dt><dd>Full-stack TypeScript: Node, Express, REST and WebSocket APIs, MongoDB, PostgreSQL, Supabase, Zod schema validation</dd>
+        <dt>ai &amp; agents</dt><dd>Anthropic API, MCP server design and the MCP TypeScript SDK, Claude Code skills and hooks, multi-agent orchestration, eval and verification harnesses, agentic QA, agentic user-testing workflows</dd>
+        <dt>practice</dt><dd>Technical and team leadership, product scoping and sequencing, code review, TDD (Jest, Vitest, Testing Library, Cypress, Playwright), automated accessibility testing (axe-core, jsx-a11y), agile delivery, CI/CD (GitHub Actions), technical writing and runbooks</dd>
       </dl>
     </div>
   </section>
